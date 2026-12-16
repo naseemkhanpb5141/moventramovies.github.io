@@ -2,7 +2,7 @@
 // Add your NEW TMDB v3 API key between the quotes below.
 // IMPORTANT: GitHub Pages is public. Anyone can view a key placed in this file.
 // Do not use a personal-use key on a monetized/commercial website without TMDB permission.
-const TMDB_API_KEY = "PASTE_YOUR_NEW_TMDB_V3_API_KEY_HERE";
+const TMDB_API_KEY = "74f80eca8dfb6d5339b02218d3aa701e";
 const API = "https://api.themoviedb.org/3";
 const IMG = "https://image.tmdb.org/t/p/w500";
 const ready = TMDB_API_KEY && !TMDB_API_KEY.startsWith("PASTE_");
