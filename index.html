@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <title>MOVENTRA MOVIES</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand-wrap" href="#" id="homeLink">
+      <span class="brand">MOVENTRA <b>MOVIES</b></span>
+      <span class="owner">Owner: Naseem Khan</span>
+    </a>
+    <div class="top-actions">
+      <a class="telegram-link" href="https://t.me/+vnUR_hi7Hb45MzNl" target="_blank" rel="noopener noreferrer">✈ Join Our Telegram</a>
+      <span class="top-tag">MOVIE DISCOVERY HUB</span>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">YOUR CINEMA DESTINATION</p>
+        <h1>Discover. Explore.<br><span>Enjoy Cinema.</span></h1>
+        <p class="sub">Explore movies and series, watch trailers, and find authorized viewing or download options.</p>
+        <form id="searchForm" class="search">
+          <input id="searchInput" type="search" placeholder="Search movies or TV series..." aria-label="Search movies or TV series">
+          <button type="submit">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="homeSections">
+      <section class="section">
+        <div class="section-head"><h2>Trending Movies</h2><span>This week</span></div>
+        <div id="trending" class="movie-grid"><p class="muted">Loading movies...</p></div>
+      </section>
+      <section class="section">
+        <div class="section-head"><h2>Popular Movies</h2></div>
+        <div id="popular" class="movie-grid"><p class="muted">Loading movies...</p></div>
+      </section>
+      <section class="section">
+        <div class="section-head"><h2>Popular TV Series</h2></div>
+        <div id="tv" class="movie-grid"><p class="muted">Loading series...</p></div>
+      </section>
+    </section>
+
+    <section id="searchSection" class="section hidden">
+      <div class="section-head"><h2 id="searchTitle">Search results</h2><button class="text-button" id="backHome">← Back to home</button></div>
+      <div id="searchResults" class="movie-grid"></div>
+    </section>
+
+    <section id="details" class="details hidden">
+      <button class="text-button back" id="backResults">← Back</button>
+      <div id="detailsContent"></div>
+    </section>
+    <p id="notice" class="notice hidden"></p>
+  </main>
+  <footer>© <span id="year"></span> MOVENTRA MOVIES · Owner: Naseem Khan<br>
+    <a class="footer-telegram" href="https://t.me/+vnUR_hi7Hb45MzNl" target="_blank" rel="noopener noreferrer">✈ Join Our Telegram</a><br>
+    <small>Movie data and images are provided by TMDB. This site is not endorsed or certified by TMDB.</small>
+  </footer>
+
+  <div id="promoOverlay" class="promo-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="promoTitle">
+    <div class="promo-card">
+      <button id="promoClose" class="promo-close" aria-label="Close">×</button>
+      <p class="eyebrow">MOVENTRA COMMUNITY</p>
+      <h2 id="promoTitle">Enjoying MOVENTRA MOVIES?</h2>
+      <p>Visit our YouTube channel and join our Telegram community for more movie updates.</p>
+      <div class="promo-buttons">
+        <a class="promo-youtube" href="https://youtube.com/@torinfiles?si=UAQ0ltQHgZmVeMEB" target="_blank" rel="noopener noreferrer">▶ Visit YouTube Channel</a>
+        <a class="promo-telegram" href="https://t.me/+vnUR_hi7Hb45MzNl" target="_blank" rel="noopener noreferrer">✈ Join Our Telegram</a>
+      </div>
+      <button id="continueDownload" class="continue-download">Continue to download</button>
+      <small class="promo-note">This is a channel promotion, not a third-party advertisement. You can close it or continue to your selected download.</small>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
