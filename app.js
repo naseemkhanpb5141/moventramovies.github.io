@@ -1,7 +1,7 @@
 // MOVENTRA MOVIES
 // Paste your NEW TMDB v3 API key between the quotes below.
 // Note: GitHub Pages is public, so a key placed here can be seen by visitors.
-const TMDB_API_KEY = "PASTE_YOUR_NEW_TMDB_V3_API_KEY_HERE";
+const TMDB_API_KEY = "74f80eca8dfb6d5339b02218d3aa701e";
 const API = "https://api.themoviedb.org/3";
 const IMG = "https://image.tmdb.org/t/p/w500";
 const BACKDROP = "https://image.tmdb.org/t/p/w1280";
