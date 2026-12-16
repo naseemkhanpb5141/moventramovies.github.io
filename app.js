@@ -1,5 +1,5 @@
 // MOVENTRA MOVIES — TMDB API setup
-// 74f80eca8dfb6d5339b02218d3aa701e  between the quotes below.
+// const TMDB_API_KEY = "74f80eca8dfb6d5339b02218d3aa701e";
 // Never paste your TMDB account password or Read Access Token here.
 const TMDB_API_KEY = "74f80eca8dfb6d5339b02218d3aa701e";
 const API = "https://api.themoviedb.org/3";
